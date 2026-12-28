@@ -1,6 +1,6 @@
 # Ansible Role: Immich
 
-Deploys [Immich](https://immich.app) with Docker Compose. The server and machine learning containers run as the unprivileged `commandah` account instead of root, with Intel GPU acceleration (Quick Sync for transcoding, OpenVINO for machine learning).
+Deploys [Immich](https://immich.app) with Docker Compose.
 
 ## Requirements
 
