@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: MIT
+---
+galaxy_info:
+  author: Joshua John
+  description: Deploy Immich via Docker Compose with non-root containers.
+  license: MIT
+  min_ansible_version: "2.22"
+  galaxy_tags:
+    - immich
+    - docker
+    - photos
+dependencies: []
+collections:
+  - ansible.posix
+  - community.docker

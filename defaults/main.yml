@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: MIT
+---
+# defaults file for immich
+immich_app_dir: "/home/{{ ansible_user }}/immich-app"
+immich_upload_location: "{{ immich_app_dir }}/library"
+immich_timezone: America/Chicago
+immich_version: v4.0.0
